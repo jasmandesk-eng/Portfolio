@@ -3,6 +3,7 @@ import { siteConfig } from "@/content/site";
 
 type SiteHeaderProps = {
   compact?: boolean;
+  tone?: "default" | "dark";
 };
 
 const navItems = [
@@ -12,9 +13,13 @@ const navItems = [
   { label: "Contact", href: "/#contact" }
 ];
 
-export function SiteHeader({ compact = false }: SiteHeaderProps) {
+export function SiteHeader({ compact = false, tone = "default" }: SiteHeaderProps) {
   return (
-    <header className={`site-header ${compact ? "site-header--compact" : ""}`}>
+    <header
+      className={`site-header ${compact ? "site-header--compact" : ""} ${
+        tone === "dark" ? "site-header--dark" : ""
+      }`.trim()}
+    >
       <Link className="site-mark" href="/" aria-label={`${siteConfig.name} home`}>
         <span>{siteConfig.name.slice(0, 1)}</span>
         <strong>{siteConfig.name}</strong>

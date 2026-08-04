@@ -1,6 +1,7 @@
 export const siteConfig = {
   name: "Jasman",
   role: "Software Engineer",
+  heroLine: "Building intelligent systems.\nSolving real problems.",
   positioning:
     "Full-stack engineer building healthcare platforms, AI-assisted workflows, and complete products from interface architecture to backend systems.",
   intro:
@@ -12,11 +13,11 @@ export const siteConfig = {
   },
   ctas: {
     primary: {
-      label: "Explore selected work",
+      label: "Explore my work",
       href: "#selected-work"
     },
     secondary: {
-      label: "Contact",
+      label: "Contact me",
       href: "#contact"
     }
   },

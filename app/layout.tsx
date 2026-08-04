@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { RouteTransitionProvider } from "@/components/route-transition/route-transition-provider";
 import { siteConfig } from "@/content/site";
 
 export const metadata: Metadata = {
@@ -41,7 +42,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <RouteTransitionProvider>{children}</RouteTransitionProvider>
+      </body>
     </html>
   );
 }

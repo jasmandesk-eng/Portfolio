@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/footer";
+import { ProjectPageReveal } from "@/components/route-transition/project-page-reveal";
 import { SiteHeader } from "@/components/site-header";
 import { projects } from "@/content/projects";
 import { siteConfig } from "@/content/site";
@@ -54,7 +55,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
   return (
     <>
-      <SiteHeader compact />
+      <ProjectPageReveal />
+      <SiteHeader compact tone="dark" />
       <main className="case-page">
         <section className="case-hero section-shell">
           <Link className="eyebrow back-link" href="/#case-studies">
